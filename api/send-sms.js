@@ -3,8 +3,8 @@
 // Do not publish this file or put it in a public repo.
 
 // ─── CONFIGURE HERE ──────────────────────────────────────────────
-const AT_USERNAME = "gfhdshj";              // sandbox = literal "sandbox"
-const AT_API_KEY  = "fgghgfdcgdshvu";
+const AT_USERNAME = "Akilinusu1";              // sandbox = literal "sandbox"
+const AT_API_KEY  = "atsk_60e49d71eb17a54efa47de8d6910738940106fde06be77c877edf513476ad71e9eb5d483";
 const AT_SENDER_ID = "";                    // optional, leave "" if none
 const SMS_API_TOKEN = "";                   // optional gate; "" disables it
 const AT_API_URL =
